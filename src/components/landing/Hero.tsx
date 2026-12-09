@@ -6,7 +6,7 @@ import { ShimmerBorderCta } from "./ShimmerBorderCta";
 
 const avatars = [
   { initial: "A", tone: "bg-brand" },
-  { initial: "S", tone: "bg-brand-violet" },
+  { initial: "S", tone: "bg-lime" },
   { initial: "M", tone: "bg-brand-deep" },
   { initial: "J", tone: "bg-badge" },
   { initial: "R", tone: "bg-brand" },
@@ -43,7 +43,7 @@ export function Hero() {
           </span>
         </h1>
 
-        <p className="hero-subtext mx-auto mt-6 max-w-2xl text-[18px] leading-7 text-lavender md:text-[20px] md:leading-8">
+        <p className="hero-subtext mx-auto mt-6 max-w-2xl text-[18px] leading-7 text-silver md:text-[20px] md:leading-8">
           Reprose turns your newsletter or blog post into LinkedIn posts, X threads, and Instagram
           carousels — written in YOUR voice, in 60 seconds.
         </p>
@@ -59,7 +59,7 @@ export function Hero() {
           <a
             href="#how-it-works"
             aria-label="See how Reprose works"
-            className="inline-flex h-14 w-full items-center justify-center rounded-xl border border-paper/70 px-8 text-base font-semibold text-paper transition-all duration-200 hover:bg-paper hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-violet sm:w-auto"
+            className="inline-flex h-14 w-full items-center justify-center rounded-xl border border-paper/70 px-8 text-base font-semibold text-paper transition-all duration-200 hover:bg-paper hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime sm:w-auto"
           >
             <RollText text="See How It Works ↓" />
           </a>
@@ -76,7 +76,7 @@ export function Hero() {
               </span>
             ))}
           </div>
-          <p className="text-[14px] text-lavender">⭐ Loved by 500+ newsletter writers</p>
+          <p className="text-[14px] text-silver">⭐ Loved by 500+ newsletter writers</p>
         </div>
 
         <div className="mt-16">

@@ -24,7 +24,7 @@ export function LoadingButton({
       className={cn(
         "relative transition-all duration-200",
         isLoading
-          ? "bg-[length:200%_100%] bg-gradient-to-r from-brand via-brand-violet to-brand"
+          ? "bg-[length:200%_100%] bg-gradient-to-r from-brand via-lime to-brand"
           : "",
         className
       )}

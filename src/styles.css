@@ -62,39 +62,39 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
+  --radius: 0.75rem;
+  --background: oklch(0.976 0.004 95);
+  --foreground: oklch(0.216 0.005 250);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
+  --card-foreground: oklch(0.216 0.005 250);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.984 0.003 247.858);
-  --sidebar-foreground: oklch(0.129 0.042 264.695);
-  --sidebar-primary: oklch(0.208 0.042 265.755);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.968 0.007 247.896);
-  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
-  --sidebar-border: oklch(0.929 0.013 255.508);
-  --sidebar-ring: oklch(0.704 0.04 256.788);
+  --popover-foreground: oklch(0.216 0.005 250);
+  --primary: oklch(0.342 0.076 155);
+  --primary-foreground: oklch(0.985 0.005 100);
+  --secondary: oklch(0.949 0.008 95);
+  --secondary-foreground: oklch(0.216 0.005 250);
+  --muted: oklch(0.949 0.008 95);
+  --muted-foreground: oklch(0.537 0.008 250);
+  --accent: oklch(0.949 0.008 95);
+  --accent-foreground: oklch(0.216 0.005 250);
+  --destructive: oklch(0.628 0.196 32);
+  --destructive-foreground: oklch(0.985 0.005 100);
+  --border: oklch(0.216 0.005 250 / 0.08);
+  --input: oklch(0.216 0.005 250 / 0.1);
+  --ring: oklch(0.537 0.008 250);
+  --chart-1: oklch(0.342 0.076 155);
+  --chart-2: oklch(0.75 0.17 120);
+  --chart-3: oklch(0.628 0.196 32);
+  --chart-4: oklch(0.216 0.005 250);
+  --chart-5: oklch(0.537 0.008 250);
+  --sidebar: oklch(0.985 0.003 95);
+  --sidebar-foreground: oklch(0.216 0.005 250);
+  --sidebar-primary: oklch(0.342 0.076 155);
+  --sidebar-primary-foreground: oklch(0.985 0.005 100);
+  --sidebar-accent: oklch(0.949 0.008 95);
+  --sidebar-accent-foreground: oklch(0.216 0.005 250);
+  --sidebar-border: oklch(0.216 0.005 250 / 0.08);
+  --sidebar-ring: oklch(0.537 0.008 250);
 }
 
 .dark {
@@ -146,25 +146,33 @@
 /* ── Reprose brand design system ───────────────────────────────────── */
 
 @theme {
-  --color-brand: oklch(0.48 0.24 290);
-  --color-brand-deep: oklch(0.36 0.21 288);
-  --color-brand-violet: oklch(0.65 0.19 291);
-  --color-brand-tint: oklch(0.94 0.03 292);
-  --color-badge: oklch(0.29 0.13 289);
-  --color-lavender: oklch(0.79 0.11 293);
-  --color-ink: oklch(0.13 0.02 285);
-  --color-ink-soft: oklch(0.21 0.06 287);
-  --color-paper: oklch(1 0 0);
-  --color-paper-warm: oklch(0.985 0.003 90);
-  --color-gray-muted: oklch(0.55 0.03 258);
-  --color-gray-faint: oklch(0.44 0.03 258);
+  /* Deep Forest Green — primary actions */
+  --color-brand: #0d3b26;
+  --color-brand-deep: #0a2c1c;
+  /* Electric Lime — highlights and badges on dark surfaces */
+  --color-lime: #d2f865;
+  /* Burnt Coral — warnings and impulse alerts */
+  --color-coral: #e85d4a;
+  /* Warm neutral surfaces */
+  --color-soft-stone: #efece6;
+  --color-alabaster: #f7f6f2;
+  --color-badge: #123f2b;
+  /* Muted silver — secondary text on dark surfaces */
+  --color-silver: #9aa39a;
+  --color-ink: #111315;
+  --color-ink-soft: #1e211f;
+  --color-paper: #ffffff;
+  --color-paper-warm: #f7f6f2;
+  --color-gray-muted: #64686a;
+  --color-gray-faint: #9aa0a6;
 
   /* dashboard chrome */
-  --color-nav: #0d0a1a;
-  --color-canvas: #f8f7ff;
-  --color-brand-glow: #9b6fff;
+  --color-nav: #0f1512;
+  --color-canvas: #f7f6f2;
+  --color-brand-glow: #d2f865;
 
-  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 
   --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
 
@@ -537,7 +545,7 @@
 @utility text-gradient-brand {
   background-image: linear-gradient(
     90deg,
-    var(--color-brand-violet),
+    var(--color-lime),
     var(--color-brand)
   );
   background-clip: text;
@@ -572,7 +580,7 @@
 
 @utility star-dots {
   background-image: radial-gradient(
-    var(--color-brand-violet) 1px,
+    var(--color-lime) 1px,
     transparent 1px
   );
   background-size: 44px 44px;
@@ -642,12 +650,12 @@
 
 @keyframes hero-border-glow {
   from { box-shadow: inset 0 0 24px color-mix(in oklab, var(--color-brand) 30%, transparent); }
-  to { box-shadow: inset 0 0 30px color-mix(in oklab, var(--color-brand-violet) 40%, transparent); }
+  to { box-shadow: inset 0 0 30px color-mix(in oklab, var(--color-lime) 40%, transparent); }
 }
 
 @keyframes hero-button-pulse {
   0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.05); box-shadow: 0 0 30px color-mix(in oklab, var(--color-brand-violet) 55%, transparent); }
+  50% { transform: scale(1.05); box-shadow: 0 0 30px color-mix(in oklab, var(--color-lime) 55%, transparent); }
 }
 
 @keyframes hero-tab-in {
@@ -721,7 +729,7 @@
   bottom: -150px;
   width: 500px;
   height: 500px;
-  background: radial-gradient(circle, color-mix(in oklab, var(--color-brand-violet) 12%, transparent) 0%, transparent 70%);
+  background: radial-gradient(circle, color-mix(in oklab, var(--color-lime) 12%, transparent) 0%, transparent 70%);
   filter: blur(60px);
   animation: hero-orb-load 1.5s ease-out 300ms both, hero-orb-two-drift 18s ease-in-out -6s infinite;
 }
@@ -1463,7 +1471,7 @@
   height: min(54vw, 660px);
   background: radial-gradient(
     circle,
-    color-mix(in oklab, var(--color-brand-violet) 24%, transparent) 0%,
+    color-mix(in oklab, var(--color-lime) 24%, transparent) 0%,
     transparent 68%
   );
   animation: aurora-drift-b 22s ease-in-out -9s infinite;
@@ -1488,7 +1496,7 @@
   background: conic-gradient(
     from 0deg at 50% 50%,
     transparent 0deg,
-    color-mix(in oklab, var(--color-brand-violet) 14%, transparent) 70deg,
+    color-mix(in oklab, var(--color-lime) 14%, transparent) 70deg,
     transparent 140deg,
     color-mix(in oklab, var(--color-brand) 10%, transparent) 220deg,
     transparent 290deg

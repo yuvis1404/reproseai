@@ -173,7 +173,7 @@ export function DashboardShell({ children }: { children: ReactNode }) {
             {!isDashboard ? (
               <Link
                 to="/dashboard"
-                className="flex h-10 shrink-0 items-center rounded-lg bg-gradient-to-r from-brand to-brand-violet px-4 text-[14px] font-semibold text-paper shadow-lg shadow-brand/25 transition-opacity hover:opacity-90"
+                className="flex h-10 shrink-0 items-center rounded-lg bg-gradient-to-r from-brand to-lime px-4 text-[14px] font-semibold text-paper shadow-lg shadow-brand/25 transition-opacity hover:opacity-90"
               >
                 ✨ Reprose It
               </Link>

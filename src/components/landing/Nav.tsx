@@ -46,14 +46,14 @@ export function Nav() {
           <Link
             to="/"
             aria-label="Reprose home"
-            className="group flex min-w-0 items-center gap-2 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-violet"
+            className="group flex min-w-0 items-center gap-2 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-lime"
           >
             <img
               src={logoAsset.url}
               alt="Reprose AI logo"
               className="size-9 shrink-0 rounded-xl transition-transform duration-300 group-hover:-rotate-6 group-hover:scale-105"
             />
-            <span className="landing-nav-wordmark truncate text-[22px] font-bold text-paper group-hover:text-lavender">
+            <span className="landing-nav-wordmark truncate text-[22px] font-bold text-paper group-hover:text-silver">
               Reprose <span className="text-gradient-brand">AI</span>
             </span>
           </Link>
@@ -63,7 +63,7 @@ export function Nav() {
               <a
                 key={link.href}
                 href={link.href}
-                className="relative whitespace-nowrap text-sm font-medium text-lavender transition-colors duration-150 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-brand after:transition-all after:duration-250 hover:text-paper hover:after:w-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-violet"
+                className="relative whitespace-nowrap text-sm font-medium text-silver transition-colors duration-150 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-brand after:transition-all after:duration-250 hover:text-paper hover:after:w-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-lime"
               >
                 {link.label}
               </a>
@@ -74,7 +74,7 @@ export function Nav() {
             <Link
               to="/login"
               aria-label="Sign in to Reprose"
-              className="nav-glass nav-glass--ghost rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-violet"
+              className="nav-glass nav-glass--ghost rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime"
             >
               <span className="nav-glass__orb" aria-hidden="true" />
               <span className="nav-glass__title">Sign In</span>
@@ -111,7 +111,7 @@ export function Nav() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="relative w-fit text-base font-medium text-lavender transition-colors duration-150 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-brand after:transition-all after:duration-250 hover:text-paper hover:after:w-full"
+                  className="relative w-fit text-base font-medium text-silver transition-colors duration-150 after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-brand after:transition-all after:duration-250 hover:text-paper hover:after:w-full"
                 >
                   {link.label}
                 </a>

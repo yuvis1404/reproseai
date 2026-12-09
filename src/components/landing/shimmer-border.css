@@ -5,7 +5,7 @@
   --vs-shimmer-border-ink: var(--color-paper);
   --vs-shimmer-border-line: color-mix(in srgb, var(--color-paper) 12%, transparent);
   --vs-shimmer-border-head: #ffffff;
-  --vs-shimmer-border-light: var(--color-brand-violet);
+  --vs-shimmer-border-light: var(--color-lime);
   --vs-shimmer-border-width: 2px;
   --vs-shimmer-border-radius: 999px;
   --vs-shimmer-border-font-size: 1.125rem;
@@ -205,7 +205,7 @@
 
 /* ── Site variants — each keeps its button's original colors ────── */
 
-/* Hero primary: brand → brand-violet gradient, paper label */
+/* Hero primary: brand → lime gradient, paper label */
 .vs-shimmer-cta--hero-primary {
   --vs-shimmer-border-radius: 12px;
   --vs-shimmer-border-font-size: 1.1rem;
@@ -213,7 +213,7 @@
   --vs-shimmer-border-line: color-mix(in srgb, var(--color-paper) 30%, transparent);
 }
 .vs-shimmer-cta--hero-primary .vs-shimmer-border-body {
-  background: linear-gradient(135deg, var(--color-brand), var(--color-brand-violet));
+  background: linear-gradient(135deg, var(--color-brand), var(--color-lime));
 }
 .vs-shimmer-cta--hero-primary .vs-shimmer-border-label {
   font-weight: 700;
@@ -267,7 +267,7 @@
   --vs-shimmer-border-bg: var(--color-paper);
   --vs-shimmer-border-ink: var(--color-brand);
   --vs-shimmer-border-line: transparent;
-  --vs-shimmer-border-light: var(--color-brand-violet);
+  --vs-shimmer-border-light: var(--color-lime);
 }
 
 /* Pro: transparent, ink hairline + label */

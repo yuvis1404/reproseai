@@ -8,7 +8,7 @@ const steps = [
     description:
       "Copy your newsletter or blog post and paste it into Reprose. Works with any length — from 100 to 10,000 words.",
     tag: "Takes 10 seconds",
-    circle: "bg-brand-tint",
+    circle: "bg-soft-stone",
   },
   {
     number: "02",
@@ -17,7 +17,7 @@ const steps = [
     description:
       "Our AI reads your content and your writing style, then generates platform-native posts that actually sound like you — not like ChatGPT.",
     tag: "Takes 15 seconds",
-    circle: "bg-gradient-to-br from-brand to-brand-violet",
+    circle: "bg-gradient-to-br from-brand to-lime",
   },
   {
     number: "03",
@@ -26,7 +26,7 @@ const steps = [
     description:
       "One-click copy for each platform. Paste directly into LinkedIn, X, or Instagram. Zero editing needed.",
     tag: "Post in seconds",
-    circle: "bg-brand-tint",
+    circle: "bg-soft-stone",
   },
 ];
 
@@ -44,7 +44,7 @@ export function HowItWorks() {
         <div className="mt-14 grid items-stretch gap-6 md:grid-cols-3">
           {steps.map((step, i) => (
             <Reveal key={step.number} delay={i * 100} className="relative h-full">
-              <article className="group relative h-full overflow-hidden rounded-2xl border border-brand-tint bg-paper p-7 shadow-[0_4px_24px_color-mix(in_oklab,var(--color-brand)_8%,transparent)] transition-all duration-300 hover:-translate-y-1 hover:border-brand hover:shadow-[0_16px_44px_color-mix(in_oklab,var(--color-brand)_18%,transparent)]">
+              <article className="group relative h-full overflow-hidden rounded-2xl border border-soft-stone bg-paper p-7 shadow-[0_4px_24px_color-mix(in_oklab,var(--color-brand)_8%,transparent)] transition-all duration-300 hover:-translate-y-1 hover:border-brand hover:shadow-[0_16px_44px_color-mix(in_oklab,var(--color-brand)_18%,transparent)]">
                 <span
                   aria-hidden="true"
                   className="text-gradient-brand pointer-events-none absolute right-4 top-2 text-[72px] font-extrabold opacity-20"
@@ -63,7 +63,7 @@ export function HowItWorks() {
                 <p className="mt-3 text-[16px] leading-7 text-gray-muted">
                   {step.description}
                 </p>
-                <span className="mt-6 inline-block rounded-full bg-brand-tint px-3 py-1 text-[12px] font-semibold text-brand-deep">
+                <span className="mt-6 inline-block rounded-full bg-soft-stone px-3 py-1 text-[12px] font-semibold text-brand-deep">
                   {step.tag}
                 </span>
               </article>

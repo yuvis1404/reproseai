@@ -70,7 +70,7 @@ function ProgressBar({ pct }: { pct: number }) {
 function PlanBadge({ tier }: { tier: string }) {
   if (tier === "pro")
     return (
-      <span className="inline-flex items-center rounded-full bg-gradient-to-r from-brand to-brand-violet px-2.5 py-1 text-[12px] font-bold text-paper">
+      <span className="inline-flex items-center rounded-full bg-gradient-to-r from-brand to-lime px-2.5 py-1 text-[12px] font-bold text-paper">
         Pro Plan 🚀
       </span>
     );
@@ -231,7 +231,7 @@ export function AccountView({ userId, email }: { userId: string; email: string }
                         className={cn(
                           "mt-3 flex h-10 w-full items-center justify-center rounded-lg text-[14px] font-semibold transition-all",
                           plan.key === "pro"
-                            ? "bg-gradient-to-r from-brand to-brand-violet text-paper hover:brightness-110"
+                            ? "bg-gradient-to-r from-brand to-lime text-paper hover:brightness-110"
                             : "border border-brand text-brand hover:bg-brand hover:text-paper",
                         )}
                       >
@@ -397,7 +397,7 @@ export function AccountView({ userId, email }: { userId: string; email: string }
               <button
                 type="button"
                 onClick={() => setVoiceOpen(true)}
-                className="mt-4 inline-flex h-11 items-center justify-center rounded-lg bg-gradient-to-r from-brand to-brand-violet px-5 text-[15px] font-semibold text-paper transition-all hover:brightness-110"
+                className="mt-4 inline-flex h-11 items-center justify-center rounded-lg bg-gradient-to-r from-brand to-lime px-5 text-[15px] font-semibold text-paper transition-all hover:brightness-110"
               >
                 Set Up Voice Profile →
               </button>

@@ -47,7 +47,7 @@ export function SiteFooter() {
               <img src={logoAsset.url} alt="Reprose AI logo" className="size-8 rounded-lg" />
               Reprose
             </Link>
-            <p className="mt-3 text-[14px] text-lavender">
+            <p className="mt-3 text-[14px] text-silver">
               One Post.{"\u00a0"}
               <br />
               Every Platform.
@@ -56,21 +56,21 @@ export function SiteFooter() {
               <a
                 href="#features"
                 aria-label="Reprose on X"
-                className="text-lavender/70 transition-colors hover:text-paper"
+                className="text-silver/70 transition-colors hover:text-paper"
               >
                 <Twitter className="size-4" aria-hidden="true" />
               </a>
               <a
                 href="#features"
                 aria-label="Reprose on LinkedIn"
-                className="text-lavender/70 transition-colors hover:text-paper"
+                className="text-silver/70 transition-colors hover:text-paper"
               >
                 <Linkedin className="size-4" aria-hidden="true" />
               </a>
               <a
                 href="#features"
                 aria-label="Reprose on Product Hunt"
-                className="text-lavender/70 transition-colors hover:text-paper"
+                className="text-silver/70 transition-colors hover:text-paper"
               >
                 <Rocket className="size-4" aria-hidden="true" />
               </a>
@@ -87,7 +87,7 @@ export function SiteFooter() {
                   <li key={link.label}>
                     <a
                       href={link.href}
-                      className="text-[14px] text-lavender transition-colors hover:text-paper"
+                      className="text-[14px] text-silver transition-colors hover:text-paper"
                     >
                       {link.label}
                     </a>

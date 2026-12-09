@@ -72,27 +72,27 @@ export function HeroMockup() {
         <div className="grid gap-4 lg:grid-cols-2">
         {/* Input panel */}
         <div className="rounded-2xl border border-paper/10 bg-ink/60 p-4">
-          <p className="text-[13px] font-medium text-lavender">
+          <p className="text-[13px] font-medium text-silver">
             📝 Paste your newsletter
           </p>
           <p
             aria-live="polite"
-            className="mt-3 min-h-[132px] rounded-xl border border-paper/10 bg-paper/5 p-3 text-left text-[13px] leading-6 text-lavender"
+            className="mt-3 min-h-[132px] rounded-xl border border-paper/10 bg-paper/5 p-3 text-left text-[13px] leading-6 text-silver"
           >
             {typedText}
-            <span aria-hidden="true" className="animate-caret ml-0.5 text-brand-violet">|</span>
+            <span aria-hidden="true" className="animate-caret ml-0.5 text-lime">|</span>
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
             {badges.map((b) => (
               <span
                 key={b}
-                className="rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] font-medium text-lavender"
+                className="rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] font-medium text-silver"
               >
                 ✅ {b}
               </span>
             ))}
           </div>
-          <div className={`mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-br from-brand to-brand-violet px-4 py-2.5 text-sm font-semibold text-paper ${buttonPulsing ? "hero-button-pulse" : ""}`}>
+          <div className={`mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-br from-brand to-lime px-4 py-2.5 text-sm font-semibold text-paper ${buttonPulsing ? "hero-button-pulse" : ""}`}>
             Reprose It
             <Sparkles className="size-4" aria-hidden="true" />
           </div>
@@ -109,7 +109,7 @@ export function HeroMockup() {
                     `${i < visibleTabs ? "hero-tab-in" : "opacity-0"} ${
                       i === 0
                         ? "rounded-lg bg-brand px-2.5 py-1 text-[12px] font-semibold text-paper"
-                        : "rounded-lg px-2.5 py-1 text-[12px] font-medium text-lavender/70"
+                        : "rounded-lg px-2.5 py-1 text-[12px] font-medium text-silver/70"
                     }`
                   }
                 >
@@ -117,7 +117,7 @@ export function HeroMockup() {
                 </span>
               ))}
             </div>
-            <span className="flex shrink-0 items-center gap-1 rounded-lg border border-paper/15 px-2 py-1 text-[12px] text-lavender">
+            <span className="flex shrink-0 items-center gap-1 rounded-lg border border-paper/15 px-2 py-1 text-[12px] text-silver">
               <Copy className="size-3" aria-hidden="true" /> Copy
             </span>
           </div>

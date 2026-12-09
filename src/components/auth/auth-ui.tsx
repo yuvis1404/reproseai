@@ -114,7 +114,7 @@ export function GradientButton({
       type={type}
       onClick={onClick}
       disabled={loading}
-      className="relative flex h-[52px] w-full items-center justify-center gap-2 rounded-[10px] bg-gradient-to-br from-brand to-brand-violet text-[16px] font-bold text-paper transition-all duration-200 hover:-translate-y-0.5 hover:scale-[1.02] hover:shadow-[0_8px_32px_rgba(108,58,232,0.45)] active:scale-[0.97] active:-translate-y-0 active:shadow-[0_2px_8px_rgba(108,58,232,0.3)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand disabled:cursor-not-allowed disabled:opacity-70 disabled:hover:scale-100 disabled:hover:translate-y-0 overflow-hidden"
+      className="relative flex h-[52px] w-full items-center justify-center gap-2 rounded-[10px] bg-gradient-to-br from-brand to-lime text-[16px] font-bold text-paper transition-all duration-200 hover:-translate-y-0.5 hover:scale-[1.02] hover:shadow-[0_8px_32px_rgba(108,58,232,0.45)] active:scale-[0.97] active:-translate-y-0 active:shadow-[0_2px_8px_rgba(108,58,232,0.3)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand disabled:cursor-not-allowed disabled:opacity-70 disabled:hover:scale-100 disabled:hover:translate-y-0 overflow-hidden"
     >
       {loading ? (
         <>

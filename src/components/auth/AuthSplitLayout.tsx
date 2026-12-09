@@ -7,7 +7,7 @@ function FloatingCards() {
   return (
     <div className="relative mt-12 hidden h-[250px] w-full max-w-md lg:block">
       <div
-        className="absolute left-0 top-0 w-[230px] animate-float rounded-xl border border-brand-violet/40 bg-ink-soft/80 p-3 text-left shadow-[0_18px_45px_color-mix(in_oklab,var(--color-brand)_35%,transparent)] backdrop-blur"
+        className="absolute left-0 top-0 w-[230px] animate-float rounded-xl border border-lime/40 bg-ink-soft/80 p-3 text-left shadow-[0_18px_45px_color-mix(in_oklab,var(--color-brand)_35%,transparent)] backdrop-blur"
         style={{ animationDuration: "7s" }}
       >
         <div className="flex items-center gap-2">
@@ -16,10 +16,10 @@ function FloatingCards() {
           </span>
           <span className="text-[11px] font-semibold text-paper">LinkedIn post</span>
         </div>
-        <p className="mt-2 text-[11px] leading-4 text-lavender">
+        <p className="mt-2 text-[11px] leading-4 text-silver">
           The 3 habits that doubled my newsletter open rate…
         </p>
-        <div className="mt-2 flex gap-3 text-[10px] text-lavender/70">
+        <div className="mt-2 flex gap-3 text-[10px] text-silver/70">
           <span>♥ 428</span>
           <span>💬 37</span>
           <span>↻ 22</span>
@@ -27,7 +27,7 @@ function FloatingCards() {
       </div>
 
       <div
-        className="absolute right-0 top-[92px] w-[200px] animate-float rounded-xl border border-brand-violet/40 bg-ink-soft/80 p-3 text-left shadow-[0_18px_45px_color-mix(in_oklab,var(--color-brand)_35%,transparent)] backdrop-blur"
+        className="absolute right-0 top-[92px] w-[200px] animate-float rounded-xl border border-lime/40 bg-ink-soft/80 p-3 text-left shadow-[0_18px_45px_color-mix(in_oklab,var(--color-brand)_35%,transparent)] backdrop-blur"
         style={{ animationDuration: "9s", animationDelay: "-2s" }}
       >
         <div className="flex items-center gap-2">
@@ -36,13 +36,13 @@ function FloatingCards() {
           </span>
           <span className="text-[11px] font-semibold text-paper">1/8 🧵</span>
         </div>
-        <p className="mt-2 text-[11px] leading-4 text-lavender">
+        <p className="mt-2 text-[11px] leading-4 text-silver">
           Everyone says “be consistent”. Nobody says how. Here's the system…
         </p>
       </div>
 
       <div
-        className="absolute bottom-0 left-6 w-[210px] animate-float rounded-xl border border-brand-violet/40 bg-ink-soft/80 p-3 text-left shadow-[0_18px_45px_color-mix(in_oklab,var(--color-brand)_35%,transparent)] backdrop-blur"
+        className="absolute bottom-0 left-6 w-[210px] animate-float rounded-xl border border-lime/40 bg-ink-soft/80 p-3 text-left shadow-[0_18px_45px_color-mix(in_oklab,var(--color-brand)_35%,transparent)] backdrop-blur"
         style={{ animationDuration: "8s", animationDelay: "-4s" }}
       >
         <div className="flex items-center gap-2">
@@ -51,7 +51,7 @@ function FloatingCards() {
           </span>
           <span className="text-[11px] font-semibold text-paper">Slide 1 of 8</span>
         </div>
-        <p className="mt-2 text-[11px] leading-4 text-lavender">
+        <p className="mt-2 text-[11px] leading-4 text-silver">
           Your voice, 8 slides, zero design work.
         </p>
       </div>
@@ -76,7 +76,7 @@ export function AuthSplitLayout({ children }: { children: ReactNode }) {
             <img src={logoAsset.url} alt="Reprose AI logo" className="size-12 rounded-2xl" />
             Reprose <span className="text-gradient-brand">AI</span>
           </p>
-          <p className="mt-3 text-[18px] font-medium text-lavender">
+          <p className="mt-3 text-[18px] font-medium text-silver">
             One Post. Every Platform.
           </p>
           <FloatingCards />

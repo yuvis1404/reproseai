@@ -17,7 +17,7 @@ const testimonials = [
     name: "Sarah K.",
     platform: "Beehiiv — 1.1K subscribers",
     initial: "S",
-    tone: "bg-brand-violet",
+    tone: "bg-lime",
   },
   {
     quote:
@@ -40,7 +40,7 @@ export function Testimonials() {
           <h2 className="text-center text-[32px] font-bold tracking-[-1px] text-paper md:text-[48px] md:leading-[56px]">
             Writers love Reprose
           </h2>
-          <p className="mx-auto mt-4 max-w-xl text-center text-[18px] leading-8 text-lavender">
+          <p className="mx-auto mt-4 max-w-xl text-center text-[18px] leading-8 text-silver">
             Join 500+ newsletter writers saving 6+ hours every week
           </p>
         </Reveal>
@@ -68,7 +68,7 @@ export function Testimonials() {
                   </span>
                   <span className="min-w-0">
                     <span className="block truncate font-bold text-paper">{t.name}</span>
-                    <span className="block text-[14px] text-lavender">{t.platform}</span>
+                    <span className="block text-[14px] text-silver">{t.platform}</span>
                   </span>
                 </figcaption>
               </figure>

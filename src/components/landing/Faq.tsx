@@ -66,7 +66,7 @@ function FaqItem({
           <span
             aria-hidden="true"
             className={cn(
-              "mt-1 grid size-5 shrink-0 place-items-center rounded-full bg-brand/25 text-lavender will-change-transform transition-transform duration-300 ease-smooth md:mt-2",
+              "mt-1 grid size-5 shrink-0 place-items-center rounded-full bg-brand/25 text-silver will-change-transform transition-transform duration-300 ease-smooth md:mt-2",
               open && "rotate-45",
             )}
           >
@@ -92,7 +92,7 @@ function FaqItem({
         )}
       >
         <div className="min-h-0 overflow-hidden">
-          <p className="px-4 pb-5 text-[15px] leading-7 text-lavender md:px-8 md:pb-7 md:text-[16px] md:leading-8">
+          <p className="px-4 pb-5 text-[15px] leading-7 text-silver md:px-8 md:pb-7 md:text-[16px] md:leading-8">
             {answer}
           </p>
         </div>

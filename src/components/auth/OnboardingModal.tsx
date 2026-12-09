@@ -67,7 +67,7 @@ function PrimaryButton({
         full ? "w-full" : "min-w-[170px] px-6",
         disabled
           ? "cursor-not-allowed bg-[oklch(0.93_0.01_265)] text-gray-muted"
-          : "cursor-pointer bg-gradient-to-br from-brand to-brand-violet text-paper hover:brightness-110",
+          : "cursor-pointer bg-gradient-to-br from-brand to-lime text-paper hover:brightness-110",
       )}
     >
       {loading ? <Loader2 className="animate-spin" size={18} /> : children}
@@ -215,7 +215,7 @@ export function OnboardingModal({
       >
         {done ? (
           <div className="flex flex-col items-center px-10 py-14 text-center">
-            <div className="flex h-20 w-20 animate-[scale-in_0.35s_ease-out] items-center justify-center rounded-full bg-gradient-to-br from-brand to-brand-violet text-[38px] text-paper">
+            <div className="flex h-20 w-20 animate-[scale-in_0.35s_ease-out] items-center justify-center rounded-full bg-gradient-to-br from-brand to-lime text-[38px] text-paper">
               <Check size={40} strokeWidth={3} />
             </div>
             <h2 id="onboarding-title" className="mt-6 text-[26px] font-extrabold text-ink">
@@ -229,7 +229,7 @@ export function OnboardingModal({
           <>
             <div className="h-1 w-full bg-[oklch(0.94_0.02_285)]">
               <div
-                className="h-full rounded-tr-full bg-gradient-to-r from-brand to-brand-violet transition-all duration-300"
+                className="h-full rounded-tr-full bg-gradient-to-r from-brand to-lime transition-all duration-300"
                 style={{ width: `${(step / 3) * 100}%` }}
               />
             </div>

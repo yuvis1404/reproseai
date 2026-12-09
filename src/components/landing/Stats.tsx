@@ -89,7 +89,7 @@ export function Stats() {
           {stats.map((stat, i) => (
             <Reveal key={stat.label} delay={i * 100} className="h-full">
               <li className="h-full">
-                <article className="card-hover group flex h-full min-h-[240px] flex-col justify-between rounded-3xl border border-brand-tint bg-paper p-8 shadow-[0_4px_24px_color-mix(in_oklab,var(--color-brand)_6%,transparent)] transition-all duration-300 hover:border-brand/40 hover:shadow-[0_16px_44px_color-mix(in_oklab,var(--color-brand)_14%,transparent)]">
+                <article className="card-hover group flex h-full min-h-[240px] flex-col justify-between rounded-3xl border border-soft-stone bg-paper p-8 shadow-[0_4px_24px_color-mix(in_oklab,var(--color-brand)_6%,transparent)] transition-all duration-300 hover:border-brand/40 hover:shadow-[0_16px_44px_color-mix(in_oklab,var(--color-brand)_14%,transparent)]">
                   <h3 className="flex items-end font-semibold text-brand-deep">
                     {/* Width keeper pins the final size while the value counts up */}
                     <span className="inline-grid justify-items-end">

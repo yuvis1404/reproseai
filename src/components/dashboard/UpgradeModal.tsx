@@ -191,7 +191,7 @@ export function UpgradeModal({
                 className={cn(
                   "mt-6 flex h-12 w-full items-center justify-center rounded-xl text-[15px] font-semibold transition-all",
                   plan.highlight
-                    ? "bg-gradient-to-r from-brand to-brand-violet text-paper shadow-lg shadow-brand/25 hover:brightness-110"
+                    ? "bg-gradient-to-r from-brand to-lime text-paper shadow-lg shadow-brand/25 hover:brightness-110"
                     : "border border-brand text-brand hover:bg-brand hover:text-paper",
                 )}
               >

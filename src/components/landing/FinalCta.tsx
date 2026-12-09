@@ -5,7 +5,7 @@ import { ShimmerBorderCta } from "./ShimmerBorderCta";
 
 export function FinalCta() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-brand-deep via-brand to-brand-violet px-5 py-24">
+    <section className="relative overflow-hidden bg-gradient-to-br from-brand-deep via-brand to-lime px-5 py-24">
       <div className="shader-frame absolute inset-0" aria-hidden="true">
         <PortalFieldCollection variant="cloud-field" hue={0} saturation={1} brightness={1} />
       </div>
@@ -22,7 +22,7 @@ export function FinalCta() {
         <h2 className="text-[34px] font-extrabold leading-tight tracking-[-1.5px] text-paper md:text-[56px] md:leading-[1.05]">
           Your best writing deserves to be seen everywhere.
         </h2>
-        <p className="mx-auto mt-5 max-w-xl text-[18px] leading-8 text-lavender md:text-[20px]">
+        <p className="mx-auto mt-5 max-w-xl text-[18px] leading-8 text-silver md:text-[20px]">
           Join 500+ newsletter writers repurposing content in 60 seconds.
         </p>
         <ShimmerBorderCta

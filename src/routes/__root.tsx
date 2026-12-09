@@ -17,9 +17,9 @@ import { ToastProvider } from "@/contexts/ToastContext";
 import { supabase } from "@/integrations/supabase/client";
 
 const primaryCta =
-  "inline-flex h-12 items-center justify-center rounded-xl bg-gradient-to-br from-brand to-brand-violet px-7 text-[15px] font-bold text-paper transition-all duration-200 hover:scale-[1.02] hover:shadow-[0_0_28px_color-mix(in_oklab,var(--color-brand)_45%,transparent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-violet";
+  "inline-flex h-12 items-center justify-center rounded-xl bg-gradient-to-br from-brand to-lime px-7 text-[15px] font-bold text-paper transition-all duration-200 hover:scale-[1.02] hover:shadow-[0_0_28px_color-mix(in_oklab,var(--color-brand)_45%,transparent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime";
 const ghostCta =
-  "inline-flex h-12 items-center justify-center rounded-xl border border-paper/40 px-7 text-[15px] font-semibold text-paper transition-colors hover:bg-paper hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-violet";
+  "inline-flex h-12 items-center justify-center rounded-xl border border-paper/40 px-7 text-[15px] font-semibold text-paper transition-colors hover:bg-paper hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime";
 
 function NotFoundComponent() {
   return (
@@ -29,7 +29,7 @@ function NotFoundComponent() {
           404
         </p>
         <h1 className="mt-4 text-[26px] font-bold text-paper sm:text-[32px]">Page not found</h1>
-        <p className="mt-3 text-[16px] leading-7 text-lavender">
+        <p className="mt-3 text-[16px] leading-7 text-silver">
           The page you're looking for doesn't exist.
         </p>
         <div className="mt-8 flex justify-center">
@@ -59,7 +59,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
         <h1 className="mt-2 text-[26px] font-bold text-paper sm:text-[32px]">
           Something went wrong
         </h1>
-        <p className="mt-3 text-[16px] leading-7 text-lavender">Try refreshing the page.</p>
+        <p className="mt-3 text-[16px] leading-7 text-silver">Try refreshing the page.</p>
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <button
             onClick={() => {

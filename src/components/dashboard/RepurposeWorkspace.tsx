@@ -351,7 +351,7 @@ export function RepurposeWorkspace({
                 "relative mt-4 flex h-14 w-full items-center justify-center gap-2 rounded-xl text-[17px] font-bold transition-all overflow-hidden",
                 !canSubmit && !loading
                   ? "cursor-not-allowed bg-[oklch(0.93_0.01_265)] text-gray-muted"
-                  : "bg-gradient-to-br from-brand to-brand-violet text-paper hover:-translate-y-0.5 hover:scale-[1.02] hover:shadow-[0_8px_32px_rgba(108,58,232,0.45)] active:scale-[0.97] active:-translate-y-0 active:shadow-[0_2px_8px_rgba(108,58,232,0.3)]",
+                  : "bg-gradient-to-br from-brand to-lime text-paper hover:-translate-y-0.5 hover:scale-[1.02] hover:shadow-[0_8px_32px_rgba(108,58,232,0.45)] active:scale-[0.97] active:-translate-y-0 active:shadow-[0_2px_8px_rgba(108,58,232,0.3)]",
                 loading && "opacity-90",
               )}
             >
