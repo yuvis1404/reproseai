@@ -1525,3 +1525,242 @@
     animation: none;
   }
 }
+
+/* ── Warm editorial interface overrides ──────────────────────────── */
+@layer base {
+  body {
+    font-family: var(--font-display);
+    background: var(--color-background);
+    color: var(--color-foreground);
+  }
+
+  :where(h1, h2, h3, h4, h5, h6) {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+
+  :where(input, textarea, select, button) {
+    font-family: inherit;
+  }
+}
+
+:where([class*="shadow-"], [class*="drop-shadow-"]) {
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+:where([class*="bg-gradient"]) {
+  background-image: none !important;
+  background-color: var(--color-brand) !important;
+}
+
+.text-gradient-brand {
+  background-image: none !important;
+  background-clip: border-box !important;
+  color: var(--color-brand) !important;
+}
+
+.landing-page {
+  background: var(--color-alabaster);
+  color: var(--color-ink);
+}
+
+.landing-page main section {
+  background-color: var(--color-alabaster) !important;
+  background-image: none !important;
+  color: var(--color-ink);
+}
+
+.landing-page main section#features,
+.landing-page main section#pricing,
+.landing-page main section#testimonials {
+  background-color: var(--color-soft-stone) !important;
+}
+
+.landing-page main section :where(h1, h2, h3, h4, h5, h6, blockquote) {
+  color: var(--color-ink) !important;
+  font-weight: 600;
+}
+
+.landing-page main section :where(p, li, [class*="text-silver"], [class*="text-paper/"], [class*="text-gray-faint"]) {
+  color: var(--color-gray-muted) !important;
+}
+
+.landing-page main section :where(.bg-brand, [class*="bg-brand/"]) {
+  background-color: var(--color-brand) !important;
+  color: var(--color-paper) !important;
+}
+
+.landing-page main section :where(.bg-lime, [class*="bg-lime/"]) {
+  background-color: var(--color-lime) !important;
+  color: var(--color-ink) !important;
+}
+
+.landing-page main section :where(.bg-paper, [class*="bg-paper/"]) {
+  background-color: var(--color-paper) !important;
+}
+
+.landing-page .shader-frame,
+.landing-page .grain,
+.landing-page .star-dots {
+  display: none !important;
+}
+
+.landing-page .hero-bloom {
+  background: var(--color-alabaster) !important;
+}
+
+.landing-page #features .feature-voice-before,
+.landing-page #features .feature-voice-after,
+.landing-page #features .feature-preview,
+.landing-page #faq li {
+  border-color: var(--color-border);
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.landing-nav--compact {
+  border-color: var(--color-border);
+  background-color: color-mix(in oklab, var(--color-paper) 94%, transparent);
+  box-shadow: none;
+  backdrop-filter: blur(18px);
+}
+
+.landing-nav .landing-nav-wordmark,
+.landing-nav .landing-nav-links a {
+  color: var(--color-ink);
+}
+
+.landing-nav .nav-glass--ghost {
+  color: var(--color-ink);
+}
+
+.landing-nav .nav-glass--ghost::before {
+  background: color-mix(in oklab, var(--color-paper) 92%, transparent);
+  box-shadow: none;
+}
+
+.landing-nav .nav-glass--ghost::after {
+  border-color: var(--color-ink);
+}
+
+.landing-nav .nav-glass__orb {
+  display: none;
+}
+
+button,
+[role="button"] {
+  border-radius: 9999px;
+  transition: transform 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+
+button:active,
+[role="button"]:active {
+  transform: scale(0.98);
+}
+
+button:disabled,
+[role="button"][aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+.font-mono,
+[class*="font-mono"],
+[data-money],
+[data-percentage],
+[data-countdown] {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.vs-shimmer-border-body {
+  background: var(--color-brand) !important;
+  box-shadow: none !important;
+}
+
+.vs-pricing-toggle,
+.vs-pricing-toggle-card,
+.vs-pricing-toggle-card .vs-pricing-toggle-name,
+.vs-pricing-toggle-card .vs-pricing-toggle-price,
+.vs-pricing-toggle-card .vs-pricing-toggle-per,
+.vs-pricing-toggle-card .vs-pricing-toggle-badge,
+.vs-pricing-toggle-card .vs-pricing-toggle-off,
+.vs-pricing-toggle-card .vs-pricing-toggle-cta {
+  font-family: var(--font-display);
+  letter-spacing: 0;
+}
+
+.vs-pricing-toggle-switch,
+.vs-pricing-toggle-card,
+.vs-pricing-toggle-card.is-featured {
+  box-shadow: none;
+}
+
+.vs-pricing-toggle-card {
+  border: 1px solid var(--color-border);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  padding: 24px;
+}
+
+.vs-pricing-toggle-card.is-featured {
+  --c-bg: var(--color-paper);
+  --c-ink: var(--color-ink);
+  --c-line: var(--color-border);
+  border-color: var(--color-brand);
+}
+
+.vs-pricing-toggle-card.is-featured .vs-pricing-toggle-price,
+.vs-pricing-toggle-card.is-featured .vs-pricing-toggle-name,
+.vs-pricing-toggle-card.is-featured .vs-pricing-toggle-cta {
+  color: var(--color-paper);
+}
+
+.vs-pricing-toggle-card .vs-pricing-toggle-price,
+.vs-pricing-toggle-card .vs-pricing-toggle-cur {
+  font-family: var(--font-mono);
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.vs-pricing-toggle-card.is-featured .vs-pricing-toggle-price {
+  font-size: 44px;
+}
+
+.vs-pricing-toggle-card .vs-pricing-toggle-cta,
+.vs-pricing-toggle-card.is-featured .vs-pricing-toggle-cta {
+  border-radius: 9999px;
+  background: var(--color-brand);
+  color: var(--color-paper);
+  box-shadow: none;
+}
+
+.vs-pricing-toggle-card .vs-pricing-toggle-cta::before {
+  background: var(--color-ink);
+}
+
+.vs-pricing-toggle-card.is-featured .vs-pricing-toggle-cta::before {
+  background: var(--color-paper);
+}
+
+.vs-pricing-toggle-card.is-featured .vs-pricing-toggle-cta:hover {
+  color: var(--color-ink);
+}
+
+.vs-pricing-toggle-card .vs-pricing-toggle-glow {
+  display: none;
+}
+
+.vs-pricing-toggle-card .vs-pricing-toggle-badge {
+  background: var(--color-lime);
+  color: var(--color-ink);
+  box-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button,
+  [role="button"] {
+    transition: none;
+  }
+}
