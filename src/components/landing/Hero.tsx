@@ -1,4 +1,4 @@
-import { PortalFieldCollection } from "@/shaders/PortalFieldCollection";
+import { ArrowDown, Star } from "lucide-react";
 
 import { HeroMockup } from "./HeroMockup";
 import { RollText } from "./RollText";
@@ -15,20 +15,16 @@ const avatars = [
 export function Hero() {
   return (
     <section className="hero-bloom relative overflow-hidden px-5 pb-24 pt-32">
-      <div className="shader-frame absolute inset-0" aria-hidden="true">
-        <PortalFieldCollection variant="cloud-field" hue={0} saturation={1} brightness={1} />
-      </div>
-      <div className="grid-overlay pointer-events-none absolute inset-0" aria-hidden="true" />
       <div className="relative mx-auto max-w-5xl text-center">
-        <span className="hero-badge relative inline-flex items-center gap-2 overflow-hidden rounded-full border border-brand bg-badge px-4 py-1.5 text-[13px] font-medium text-paper">
-          ✨ AI-Powered Content Repurposing for Writers
+        <span className="hero-badge relative inline-flex items-center gap-2 overflow-hidden rounded-full border border-brand/15 bg-white px-4 py-1.5 text-[13px] font-medium text-brand">
+          <Star className="size-4" strokeWidth={1.75} aria-hidden="true" /> AI-Powered Content Repurposing for Writers
           <span
             aria-hidden="true"
             className="animate-shimmer absolute inset-y-0 left-0 w-1/3 [animation-delay:600ms]"
           />
         </span>
 
-        <h1 className="mt-8 text-[38px] font-extrabold leading-[1.05] tracking-[-1.5px] text-paper sm:text-[48px] md:text-[72px] md:leading-[80px] md:tracking-[-2px]">
+        <h1 className="mt-8 text-[38px] font-semibold leading-[1.05] tracking-tight text-ink sm:text-[48px] md:text-[72px] md:leading-[80px]">
           <span className="mask-line">
             <span className="whitespace-nowrap" style={{ animationDelay: "280ms" }}>
               One Post.
@@ -36,14 +32,14 @@ export function Hero() {
           </span>
           <span className="mask-line">
             <span className="whitespace-nowrap" style={{ animationDelay: "420ms" }}>
-              <span className="text-gradient-brand hero-gradient-text block drop-shadow-[0_0_28px_color-mix(in_oklab,var(--color-brand)_45%,transparent)]">
+              <span className="hero-gradient-text block text-brand">
                 Every Platform.
               </span>
             </span>
           </span>
         </h1>
 
-        <p className="hero-subtext mx-auto mt-6 max-w-2xl text-[18px] leading-7 text-silver md:text-[20px] md:leading-8">
+        <p className="hero-subtext mx-auto mt-6 max-w-2xl text-[18px] leading-7 text-gray-muted md:text-[20px] md:leading-8">
           Reprose turns your newsletter or blog post into LinkedIn posts, X threads, and Instagram
           carousels — written in YOUR voice, in 60 seconds.
         </p>
@@ -59,9 +55,10 @@ export function Hero() {
           <a
             href="#how-it-works"
             aria-label="See how Reprose works"
-            className="inline-flex h-14 w-full items-center justify-center rounded-xl border border-paper/70 px-8 text-base font-semibold text-paper transition-all duration-200 hover:bg-paper hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime sm:w-auto"
+            className="inline-flex h-14 w-full items-center justify-center gap-2 rounded-full border border-ink/15 bg-paper px-8 text-base font-semibold text-ink transition-transform duration-150 hover:bg-soft-stone active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand sm:w-auto"
           >
-            <RollText text="See How It Works ↓" />
+            <RollText text="See How It Works" />
+            <ArrowDown className="size-4" strokeWidth={1.75} aria-hidden="true" />
           </a>
         </div>
 
@@ -76,7 +73,7 @@ export function Hero() {
               </span>
             ))}
           </div>
-          <p className="text-[14px] text-silver">⭐ Loved by 500+ newsletter writers</p>
+          <p className="flex items-center gap-2 text-[14px] text-gray-muted"><Star className="size-4 fill-lime text-brand" strokeWidth={1.75} aria-hidden="true" />Loved by 500+ newsletter writers</p>
         </div>
 
         <div className="mt-16">

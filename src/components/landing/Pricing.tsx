@@ -1,5 +1,6 @@
 import { Reveal, SectionLabel } from "./Reveal";
 import { PricingToggle } from "./PricingToggle";
+import { ArrowDownLeft, Check, LockKeyhole } from "lucide-react";
 
 export function Pricing() {
   return (
@@ -20,9 +21,9 @@ export function Pricing() {
         </Reveal>
 
         <ul className="mt-12 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-[14px] text-gray-muted">
-          <li>🔒 Secure Stripe payments</li>
-          <li>↩️ Cancel anytime</li>
-          <li>✅ No credit card for free plan</li>
+          <li className="flex items-center gap-2"><LockKeyhole className="size-4 text-brand" strokeWidth={1.75} />Secure Stripe payments</li>
+          <li className="flex items-center gap-2"><ArrowDownLeft className="size-4 text-brand" strokeWidth={1.75} />Cancel anytime</li>
+          <li className="flex items-center gap-2"><Check className="size-4 text-brand" strokeWidth={1.75} />No credit card for free plan</li>
         </ul>
       </div>
     </section>

@@ -1,4 +1,5 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
+import { Mail } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
 
@@ -52,7 +53,7 @@ function ResetPasswordPage() {
   if (sent) {
     return (
       <AuthCenterPanel>
-        <span className="inline-block animate-bounce text-[52px]">✉️</span>
+        <span className="inline-flex justify-center text-brand"><Mail size={44} strokeWidth={1.75} /></span>
         <h1 className="mt-4 text-[28px] font-extrabold tracking-[-0.8px] text-ink">Check your email</h1>
         <p className="mt-3 text-[15px] leading-6 text-gray-muted">
           We sent a password reset link to{" "}

@@ -1,6 +1,13 @@
 import { Reveal } from "./Reveal";
+import { BookOpen, FileText, Globe2, Ghost, Mail } from "lucide-react";
 
-const platforms = ["📧 Substack", "🐝 Beehiiv", "👻 Ghost", "📰 Medium", "🌐 WordPress"];
+const platforms = [
+  { name: "Substack", icon: Mail },
+  { name: "Beehiiv", icon: BookOpen },
+  { name: "Ghost", icon: Ghost },
+  { name: "Medium", icon: FileText },
+  { name: "WordPress", icon: Globe2 },
+];
 
 export function PlatformBar() {
   return (
@@ -11,11 +18,12 @@ export function PlatformBar() {
           <ul className="animate-marquee flex w-max items-center gap-x-8 will-change-transform hover:[animation-play-state:paused] motion-reduce:animate-none">
             {[...platforms, ...platforms].map((p, i) => (
               <li
-                key={`${p}-${i}`}
+                key={`${p.name}-${i}`}
                 aria-hidden={i >= platforms.length}
-                className="text-[16px] font-semibold text-paper opacity-50 transition-opacity duration-300 hover:opacity-100"
+                className="flex items-center gap-2 text-[16px] font-semibold text-ink opacity-70 transition-opacity duration-300 hover:opacity-100"
               >
-                {p}
+                <p.icon className="size-4" strokeWidth={1.75} aria-hidden="true" />
+                {p.name}
               </li>
             ))}
           </ul>

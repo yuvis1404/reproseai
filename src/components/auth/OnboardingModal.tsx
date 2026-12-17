@@ -1,4 +1,21 @@
-import { Check, Loader2 } from "lucide-react";
+import {
+  BookOpen,
+  ChartNoAxesCombined,
+  Check,
+  FileText,
+  GraduationCap,
+  Hand,
+  Laugh,
+  Lightbulb,
+  Loader2,
+  MessageCircle,
+  Mic2,
+  PenLine,
+  Pin,
+  ScrollText,
+  Target,
+  type LucideIcon,
+} from "lucide-react";
 import { useEffect, useState } from "react";
 import { toast } from "sonner";
 
@@ -8,31 +25,31 @@ import { cn } from "@/lib/utils";
 const CONTENT_TYPES = [
   {
     value: "newsletter",
-    emoji: "📧",
+    icon: BookOpen,
     title: "Newsletter",
     subtitle: "Substack, Beehiiv, Ghost, ConvertKit",
   },
   {
     value: "blog",
-    emoji: "📝",
+    icon: FileText,
     title: "Blog Posts",
     subtitle: "WordPress, Medium, personal blog, articles",
   },
-  { value: "both", emoji: "✍️", title: "Both", subtitle: "I write newsletters AND blog posts" },
+  { value: "both", icon: PenLine, title: "Both", subtitle: "I write newsletters AND blog posts" },
 ] as const;
 
 const TONES = [
-  { value: "direct", emoji: "🎯", title: "Direct", subtitle: "Clear, no-fluff, straight to the point" },
+  { value: "direct", icon: Target, title: "Direct", subtitle: "Clear, no-fluff, straight to the point" },
   {
     value: "conversational",
-    emoji: "💬",
+    icon: MessageCircle,
     title: "Conversational",
     subtitle: "Warm, casual, like talking to a friend",
   },
-  { value: "data-driven", emoji: "📊", title: "Data-driven", subtitle: "Evidence-based, facts and numbers" },
-  { value: "storytelling", emoji: "📖", title: "Storytelling", subtitle: "Narrative-led, example-heavy" },
-  { value: "humorous", emoji: "😄", title: "Humorous", subtitle: "Witty, light-hearted, occasional jokes" },
-  { value: "educational", emoji: "🎓", title: "Educational", subtitle: "Teaching-focused, how-to style" },
+  { value: "data-driven", icon: ChartNoAxesCombined, title: "Data-driven", subtitle: "Evidence-based, facts and numbers" },
+  { value: "storytelling", icon: ScrollText, title: "Storytelling", subtitle: "Narrative-led, example-heavy" },
+  { value: "humorous", icon: Laugh, title: "Humorous", subtitle: "Witty, light-hearted, occasional jokes" },
+  { value: "educational", icon: GraduationCap, title: "Educational", subtitle: "Teaching-focused, how-to style" },
 ] as const;
 
 const SAMPLES = [
@@ -42,7 +59,7 @@ const SAMPLES = [
 ];
 
 const ghostButton =
-  "rounded-[10px] px-4 py-3 text-[15px] font-semibold text-gray-muted transition-colors hover:text-ink";
+  "rounded-full px-4 py-3 text-[15px] font-semibold text-gray-muted transition-colors hover:text-ink";
 
 function PrimaryButton({
   children,
@@ -63,11 +80,11 @@ function PrimaryButton({
       onClick={onClick}
       disabled={disabled || loading}
       className={cn(
-        "flex h-[52px] items-center justify-center gap-2 rounded-[10px] text-[16px] font-bold transition-all duration-200",
+        "flex h-[52px] items-center justify-center gap-2 rounded-full text-[16px] font-semibold transition-transform duration-150 active:scale-[0.98]",
         full ? "w-full" : "min-w-[170px] px-6",
         disabled
           ? "cursor-not-allowed bg-[oklch(0.93_0.01_265)] text-gray-muted"
-          : "cursor-pointer bg-gradient-to-br from-brand to-lime text-paper hover:brightness-110",
+          : "cursor-pointer bg-brand text-paper hover:bg-brand-deep",
       )}
     >
       {loading ? <Loader2 className="animate-spin" size={18} /> : children}
@@ -197,8 +214,8 @@ export function OnboardingModal({
       onSaved?.();
       toast.success(
         controlled
-          ? "✅ Voice profile saved!"
-          : "✅ Voice profile saved! Your first 3 repurposes are on us.",
+          ? "Voice profile saved!"
+          : "Voice profile saved! Your first 3 repurposes are on us.",
       );
     }, controlled ? 1200 : 2000);
   }
@@ -218,8 +235,8 @@ export function OnboardingModal({
             <div className="flex h-20 w-20 animate-[scale-in_0.35s_ease-out] items-center justify-center rounded-full bg-gradient-to-br from-brand to-lime text-[38px] text-paper">
               <Check size={40} strokeWidth={3} />
             </div>
-            <h2 id="onboarding-title" className="mt-6 text-[26px] font-extrabold text-ink">
-              You're all set! 🎉
+            <h2 id="onboarding-title" className="mt-6 text-[26px] font-semibold text-ink">
+              You're all set!
             </h2>
             <p className="mt-2 text-[16px] text-gray-muted">
               Your AI is now trained on your writing style.
@@ -238,7 +255,7 @@ export function OnboardingModal({
 
               {step === 1 && (
                 <div>
-                  <p className="mt-4 text-center text-[64px] leading-none">👋</p>
+                  <p className="mt-4 flex justify-center text-brand"><Hand size={42} strokeWidth={1.75} /></p>
                   <h2
                     id="onboarding-title"
                     className="mt-3 text-center text-[26px] font-extrabold text-ink"
@@ -268,7 +285,7 @@ export function OnboardingModal({
                               : "border-[oklch(0.92_0.01_265)] bg-paper hover:border-brand/40",
                           )}
                         >
-                          <span className="text-[26px] leading-none">{item.emoji}</span>
+                          <span className="grid size-10 shrink-0 place-items-center rounded-full bg-soft-stone text-brand"><item.icon size={20} strokeWidth={1.75} /></span>
                           <span>
                             <span className="block text-[15px] font-bold text-ink">{item.title}</span>
                             <span className="block text-[14px] text-gray-muted">{item.subtitle}</span>
@@ -287,8 +304,8 @@ export function OnboardingModal({
 
               {step === 2 && (
                 <div>
-                  <div className="mx-auto mt-4 flex h-12 w-12 items-center justify-center rounded-full bg-[color-mix(in_oklab,var(--color-brand)_12%,white)] text-[24px]">
-                    🎤
+                  <div className="mx-auto mt-4 flex h-12 w-12 items-center justify-center rounded-full bg-soft-stone text-brand">
+                    <Mic2 size={22} strokeWidth={1.75} />
                   </div>
                   <h2
                     id="onboarding-title"
@@ -300,8 +317,8 @@ export function OnboardingModal({
                     Paste examples of your writing so Reprose outputs sound like YOU — not like
                     generic AI.
                   </p>
-                  <div className="mt-5 rounded-[8px] border-l-[3px] border-brand bg-[color-mix(in_oklab,var(--color-brand)_8%,white)] px-4 py-3 text-[14px] text-brand">
-                    💡 This step is optional but highly recommended. The more you share, the better
+                  <div className="mt-5 flex gap-2 rounded-xl border border-ink/[0.06] bg-soft-stone px-4 py-3 text-[14px] text-ink">
+                    <Lightbulb className="mt-0.5 size-4 shrink-0 text-brand" strokeWidth={1.75} /> This step is optional but highly recommended. The more you share, the better
                     your outputs will match your voice.
                   </div>
                   <div className="mt-5 flex flex-col gap-4">
@@ -322,7 +339,7 @@ export function OnboardingModal({
                             )
                           }
                           placeholder={field.placeholder}
-                          className="h-[100px] w-full resize-none rounded-[10px] border border-[oklch(0.92_0.01_265)] bg-paper p-3 text-[15px] text-ink outline-none transition-all placeholder:text-gray-muted/70 focus:border-brand focus:shadow-[0_0_0_4px_color-mix(in_oklab,var(--color-brand)_18%,transparent)]"
+                          className="h-[100px] w-full resize-none rounded-xl border border-ink/[0.08] bg-paper p-3 text-[15px] text-ink outline-none transition-colors placeholder:text-gray-muted/70 focus:border-brand focus:ring-2 focus:ring-brand/10"
                         />
                         <p className="mt-1 text-right text-[12px] text-gray-muted">
                           {samples[index]!.length} characters
@@ -331,7 +348,7 @@ export function OnboardingModal({
                     ))}
                   </div>
                   <p className="mt-3 text-[13px] text-gray-muted">
-                    📌 Paste your best writing — intros, key insights, or anything that sounds most
+                    Paste your best writing — intros, key insights, or anything that sounds most
                     like your natural voice.
                   </p>
                   <div className="mt-6 flex items-center justify-between gap-3">
@@ -345,8 +362,8 @@ export function OnboardingModal({
 
               {step === 3 && (
                 <div>
-                  <div className="mx-auto mt-4 flex h-12 w-12 items-center justify-center rounded-full bg-[color-mix(in_oklab,var(--color-brand)_12%,white)] text-[24px]">
-                    ✏️
+                  <div className="mx-auto mt-4 flex h-12 w-12 items-center justify-center rounded-full bg-soft-stone text-brand">
+                    <PenLine size={22} strokeWidth={1.75} />
                   </div>
                   <h2
                     id="onboarding-title"
@@ -385,7 +402,7 @@ export function OnboardingModal({
                           </span>
                           <span>
                             <span className="block text-[15px] font-bold text-ink">
-                              {tone.emoji} {tone.title}
+                            <tone.icon className="mr-1 inline size-4 text-brand" strokeWidth={1.75} />{tone.title}
                             </span>
                             <span className="block text-[13px] text-gray-muted">{tone.subtitle}</span>
                           </span>

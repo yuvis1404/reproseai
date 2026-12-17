@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Copy, Sparkles } from "lucide-react";
+import { Check, Copy, FileText, Sparkles } from "lucide-react";
 
 const tabs = ["LinkedIn", "X Thread", "Instagram", "Hook"];
 const badges = ["LinkedIn", "X Thread", "Instagram", "Hook"];
@@ -15,7 +15,7 @@ Here's what they're leaving behind:
 That's not a writing problem.
 That's a distribution problem.
 
-Fix it in 60 seconds. 👇`;
+Fix it in 60 seconds.`;
 
 const inputText = "This week I've been thinking about why most newsletter writers leave 80% of their reach on the table...";
 
@@ -72,8 +72,8 @@ export function HeroMockup() {
         <div className="grid gap-4 lg:grid-cols-2">
         {/* Input panel */}
         <div className="rounded-2xl border border-paper/10 bg-ink/60 p-4">
-          <p className="text-[13px] font-medium text-silver">
-            📝 Paste your newsletter
+          <p className="flex items-center gap-2 text-[13px] font-medium text-silver">
+            <FileText className="size-4" strokeWidth={1.75} aria-hidden="true" /> Paste your newsletter
           </p>
           <p
             aria-live="polite"
@@ -88,7 +88,7 @@ export function HeroMockup() {
                 key={b}
                 className="rounded-full border border-brand/40 bg-brand/15 px-3 py-1 text-[12px] font-medium text-silver"
               >
-                ✅ {b}
+                <Check className="mr-1 inline size-3.5" strokeWidth={1.75} />{b}
               </span>
             ))}
           </div>

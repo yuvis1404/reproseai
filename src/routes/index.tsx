@@ -68,7 +68,7 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <div className="landing-page font-display min-h-screen bg-ink antialiased">
+    <div className="landing-page font-display min-h-screen bg-alabaster antialiased">
       <LandingScrollObserver />
       <LandingParallax />
       <Nav />

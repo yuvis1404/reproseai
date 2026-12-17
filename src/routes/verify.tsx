@@ -1,4 +1,5 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
+import { Info, Mail } from "lucide-react";
 import { useEffect, useState } from "react";
 import { toast } from "sonner";
 
@@ -49,20 +50,20 @@ function VerifyPage() {
       toast.error(error.message);
       return;
     }
-    toast.success("Email resent! ✅");
+    toast.success("Email resent!");
     setSeconds(30);
   }
 
   return (
     <AuthCenterPanel>
-      <span className="inline-block animate-bounce text-[52px]">📧</span>
+      <span className="inline-flex justify-center text-brand"><Mail size={44} strokeWidth={1.75} /></span>
       <h1 className="mt-4 text-[28px] font-extrabold tracking-[-0.8px] text-ink">Check your inbox</h1>
       <p className="mt-3 text-[15px] text-gray-muted">We sent a verification link to:</p>
       <p className="mt-1 text-[16px] font-bold text-brand">{email ?? "your email address"}</p>
       <p className="mt-4 text-[15px] leading-6 text-gray-muted">
         Click the link in the email to activate your account and start repurposing.
       </p>
-      <p className="mt-3 text-[13px] text-gray-muted/80">💡 Can't find it? Check your spam folder.</p>
+      <p className="mt-3 flex items-center justify-center gap-2 text-[13px] text-gray-muted/80"><Info size={15} strokeWidth={1.75} />Can't find it? Check your spam folder.</p>
 
       <div className="mt-7 flex flex-col gap-3">
         <button

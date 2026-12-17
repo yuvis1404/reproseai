@@ -1,9 +1,11 @@
+import { ArrowRight, ClipboardPaste, Copy, Sparkles } from "lucide-react";
+
 import { Reveal, SectionLabel } from "./Reveal";
 
 const steps = [
   {
     number: "01",
-    icon: "📋",
+    icon: ClipboardPaste,
     title: "Paste Your Post",
     description:
       "Copy your newsletter or blog post and paste it into Reprose. Works with any length — from 100 to 10,000 words.",
@@ -12,16 +14,16 @@ const steps = [
   },
   {
     number: "02",
-    icon: "✨",
+    icon: Sparkles,
     title: "AI Repurposes It",
     description:
       "Our AI reads your content and your writing style, then generates platform-native posts that actually sound like you — not like ChatGPT.",
     tag: "Takes 15 seconds",
-    circle: "bg-gradient-to-br from-brand to-lime",
+    circle: "bg-lime text-ink",
   },
   {
     number: "03",
-    icon: "🚀",
+    icon: Copy,
     title: "Copy & Post Everywhere",
     description:
       "One-click copy for each platform. Paste directly into LinkedIn, X, or Instagram. Zero editing needed.",
@@ -44,7 +46,7 @@ export function HowItWorks() {
         <div className="mt-14 grid items-stretch gap-6 md:grid-cols-3">
           {steps.map((step, i) => (
             <Reveal key={step.number} delay={i * 100} className="relative h-full">
-              <article className="group relative h-full overflow-hidden rounded-2xl border border-soft-stone bg-paper p-7 shadow-[0_4px_24px_color-mix(in_oklab,var(--color-brand)_8%,transparent)] transition-all duration-300 hover:-translate-y-1 hover:border-brand hover:shadow-[0_16px_44px_color-mix(in_oklab,var(--color-brand)_18%,transparent)]">
+              <article className="group relative h-full overflow-hidden rounded-2xl border border-ink/[0.06] bg-paper p-7 transition-transform duration-300 hover:-translate-y-1 hover:border-brand/40">
                 <span
                   aria-hidden="true"
                   className="text-gradient-brand pointer-events-none absolute right-4 top-2 text-[72px] font-extrabold opacity-20"
@@ -53,9 +55,9 @@ export function HowItWorks() {
                 </span>
                 <span
                   aria-hidden="true"
-                  className={`grid size-16 place-items-center rounded-full text-2xl ${step.circle}`}
+                  className={`grid size-14 place-items-center rounded-full ${step.circle}`}
                 >
-                  {step.icon}
+                  <step.icon className="size-6" strokeWidth={1.75} />
                 </span>
                 <h3 className="relative mt-6 text-[22px] font-bold text-ink">
                   {step.title}
@@ -72,7 +74,7 @@ export function HowItWorks() {
                   aria-hidden="true"
                   className="absolute -right-4 top-1/2 hidden -translate-y-1/2 text-xl text-brand/60 md:block"
                 >
-                  →
+                  <ArrowRight className="size-5" strokeWidth={1.75} />
                 </span>
               )}
             </Reveal>

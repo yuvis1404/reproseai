@@ -9,6 +9,7 @@ import {
   type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
+import { AlertTriangle, ArrowLeft } from "lucide-react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -17,24 +18,24 @@ import { ToastProvider } from "@/contexts/ToastContext";
 import { supabase } from "@/integrations/supabase/client";
 
 const primaryCta =
-  "inline-flex h-12 items-center justify-center rounded-xl bg-gradient-to-br from-brand to-lime px-7 text-[15px] font-bold text-paper transition-all duration-200 hover:scale-[1.02] hover:shadow-[0_0_28px_color-mix(in_oklab,var(--color-brand)_45%,transparent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime";
+  "inline-flex h-12 items-center justify-center gap-2 rounded-full bg-brand px-7 text-[15px] font-semibold text-paper transition-transform duration-150 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand";
 const ghostCta =
-  "inline-flex h-12 items-center justify-center rounded-xl border border-paper/40 px-7 text-[15px] font-semibold text-paper transition-colors hover:bg-paper hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime";
+  "inline-flex h-12 items-center justify-center gap-2 rounded-full border border-ink/10 bg-paper px-7 text-[15px] font-semibold text-ink transition-colors hover:bg-soft-stone focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand";
 
 function NotFoundComponent() {
   return (
-    <div className="font-display hero-bloom flex min-h-screen items-center justify-center bg-ink px-5 py-16">
+    <div className="font-display flex min-h-screen items-center justify-center bg-alabaster px-5 py-16">
       <div className="w-full max-w-lg text-center">
-        <p className="text-gradient-brand text-[88px] font-extrabold leading-none tracking-[-3px] sm:text-[120px]">
+        <p className="font-mono text-[88px] font-semibold leading-none sm:text-[120px]">
           404
         </p>
-        <h1 className="mt-4 text-[26px] font-bold text-paper sm:text-[32px]">Page not found</h1>
-        <p className="mt-3 text-[16px] leading-7 text-silver">
+        <h1 className="mt-4 text-[26px] font-semibold text-ink sm:text-[32px]">Page not found</h1>
+        <p className="mt-3 text-[16px] leading-7 text-gray-muted">
           The page you're looking for doesn't exist.
         </p>
         <div className="mt-8 flex justify-center">
           <Link to="/" className={primaryCta}>
-            ← Back to Home
+            <ArrowLeft size={16} strokeWidth={1.75} /> Back to Home
           </Link>
         </div>
       </div>
@@ -51,15 +52,13 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   }, [error]);
 
   return (
-    <div className="font-display hero-bloom flex min-h-screen items-center justify-center bg-ink px-5 py-16">
+    <div className="font-display flex min-h-screen items-center justify-center bg-alabaster px-5 py-16">
       <div className="w-full max-w-lg text-center">
-        <p aria-hidden className="text-[56px]">
-          ⚠️
-        </p>
-        <h1 className="mt-2 text-[26px] font-bold text-paper sm:text-[32px]">
+        <p aria-hidden className="flex justify-center text-coral"><AlertTriangle size={48} strokeWidth={1.75} /></p>
+        <h1 className="mt-2 text-[26px] font-semibold text-ink sm:text-[32px]">
           Something went wrong
         </h1>
-        <p className="mt-3 text-[16px] leading-7 text-silver">Try refreshing the page.</p>
+        <p className="mt-3 text-[16px] leading-7 text-gray-muted">Try refreshing the page.</p>
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <button
             onClick={() => {
@@ -71,7 +70,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
             Refresh Page
           </button>
           <a href="/" className={ghostCta}>
-            ← Back to Home
+            <ArrowLeft size={16} strokeWidth={1.75} /> Back to Home
           </a>
         </div>
       </div>

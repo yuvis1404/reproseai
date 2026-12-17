@@ -4,7 +4,7 @@ import { useId, useState, type InputHTMLAttributes, type ReactNode } from "react
 import { cn } from "@/lib/utils";
 
 const fieldClass =
-  "h-12 w-full rounded-[10px] border border-[oklch(0.92_0.01_265)] bg-paper px-3.5 text-[15px] text-ink outline-none transition-all duration-200 placeholder:text-gray-muted/70 focus:border-brand focus:shadow-[0_0_0_4px_color-mix(in_oklab,var(--color-brand)_18%,transparent)]";
+  "h-12 w-full rounded-xl border border-ink/[0.08] bg-paper px-3.5 text-[15px] text-ink outline-none transition-colors duration-200 placeholder:text-gray-muted/70 focus:border-brand focus:ring-2 focus:ring-brand/10";
 
 export function AuthField({
   label,
@@ -52,9 +52,9 @@ export function PasswordField({
   const meta = [
     { label: "Too weak", color: "bg-destructive", width: "20%" },
     { label: "Weak", color: "bg-destructive", width: "35%" },
-    { label: "Fair", color: "bg-[oklch(0.79_0.16_80)]", width: "60%" },
-    { label: "Good", color: "bg-[oklch(0.72_0.17_150)]", width: "80%" },
-    { label: "Strong", color: "bg-[oklch(0.65_0.18_150)]", width: "100%" },
+    { label: "Fair", color: "bg-coral", width: "60%" },
+    { label: "Good", color: "bg-brand", width: "80%" },
+    { label: "Strong", color: "bg-brand", width: "100%" },
   ][score]!;
 
   return (
@@ -114,7 +114,7 @@ export function GradientButton({
       type={type}
       onClick={onClick}
       disabled={loading}
-      className="relative flex h-[52px] w-full items-center justify-center gap-2 rounded-[10px] bg-gradient-to-br from-brand to-lime text-[16px] font-bold text-paper transition-all duration-200 hover:-translate-y-0.5 hover:scale-[1.02] hover:shadow-[0_8px_32px_rgba(108,58,232,0.45)] active:scale-[0.97] active:-translate-y-0 active:shadow-[0_2px_8px_rgba(108,58,232,0.3)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand disabled:cursor-not-allowed disabled:opacity-70 disabled:hover:scale-100 disabled:hover:translate-y-0 overflow-hidden"
+      className="relative flex h-[52px] w-full items-center justify-center gap-2 rounded-full bg-brand text-[16px] font-semibold text-paper transition-transform duration-150 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand disabled:cursor-not-allowed disabled:opacity-70 disabled:active:scale-100 overflow-hidden"
     >
       {loading ? (
         <>
@@ -153,7 +153,7 @@ export function GoogleButton({
       onClick={onClick}
       disabled={disabled || loading}
       aria-busy={loading}
-      className="relative flex h-12 w-full items-center justify-center gap-2.5 rounded-[10px] border border-[oklch(0.92_0.01_265)] bg-paper text-[15px] font-semibold text-ink transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_4px_16px_rgba(108,58,232,0.2)] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60 overflow-hidden"
+      className="relative flex h-12 w-full items-center justify-center gap-2.5 rounded-full border border-ink/[0.08] bg-paper text-[15px] font-semibold text-ink transition-transform duration-150 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60 disabled:active:scale-100 overflow-hidden"
     >
       {loading ? (
         <>

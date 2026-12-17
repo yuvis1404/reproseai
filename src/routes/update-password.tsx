@@ -46,7 +46,7 @@ function UpdatePasswordPage() {
       toast.error(error.message);
       return;
     }
-    toast.success("Password updated ✅");
+    toast.success("Password updated");
     navigate({ to: "/dashboard", replace: true });
   }
 

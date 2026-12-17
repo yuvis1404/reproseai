@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Mic2 } from "lucide-react";
 import { useEffect, useRef } from "react";
 
 import { mountStackCards } from "@/lib/vs-stack-cards";
@@ -63,7 +64,7 @@ const cards: {
     description: "Numbered tweet threads that build anticipation and drive profile follows.",
     preview: (
       <>
-        <p className="font-semibold text-paper">1/8 🧵</p>
+        <p className="font-semibold text-paper">1/8 X thread</p>
         <p>You don't have a writing problem.</p>
         <p>You have a distribution problem. Here's the fix:</p>
       </>
@@ -150,7 +151,7 @@ export function Features() {
                       aria-hidden="true"
                       className="inline-block text-2xl transition-transform duration-400 group-hover:-translate-y-1 group-hover:scale-110"
                     >
-                      🎤
+                      <Mic2 className="size-6" strokeWidth={1.75} />
                     </span>
                     <p className="mt-3 inline-block rounded-full bg-brand/25 px-3 py-1 text-[11px] font-bold uppercase tracking-[2px] text-silver">
                       Key differentiator
@@ -168,7 +169,7 @@ export function Features() {
                   <div className="grid items-center gap-4 sm:grid-cols-[1fr_auto_1fr]">
                     <div className="feature-voice-before rounded-2xl border border-paper/10 bg-paper/[0.06] p-4">
                       <p className="text-[12px] font-bold uppercase tracking-wider text-[oklch(0.72_0.17_25)]">
-                        ✕ Generic AI output
+                        Generic AI output
                       </p>
                       <p className="mt-2 text-[13px] leading-6 text-silver/80">
                         "In today's fast-paced digital landscape, leveraging content repurposing is
@@ -183,7 +184,7 @@ export function Features() {
                     </p>
                     <div className="feature-voice-after rounded-2xl border border-brand/40 bg-brand/10 p-4 shadow-[0_0_24px_color-mix(in_oklab,var(--color-brand)_25%,transparent)]">
                       <p className="text-[12px] font-bold uppercase tracking-wider text-[oklch(0.8_0.17_150)]">
-                        ✓ Your voice output
+                        Your voice output
                       </p>
                       <p className="mt-2 text-[13px] leading-6 text-paper">
                         "I spent 8 hours on this newsletter. Then posted it once. That was the
