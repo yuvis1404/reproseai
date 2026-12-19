@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { X, Zap } from "lucide-react";
+import { AlertTriangle, X } from "lucide-react";
 
 function storageKey(userId: string, used: number) {
   return `reprose:nudge-dismissed:${userId}:${used}`;
@@ -42,9 +42,9 @@ export function UsageNudgeBanner({
   }
 
   return (
-    <div className="mb-5 flex items-center gap-3 rounded-xl border border-[#FDE68A] bg-[linear-gradient(135deg,#FFF7ED,#FFFBF0)] px-4 py-3">
-      <Zap className="h-4.5 w-4.5 shrink-0 text-[#F59E0B]" />
-      <p className="min-w-0 flex-1 text-[14px] text-[#92400E]">
+    <div className="mb-5 flex items-center gap-3 rounded-2xl border border-coral/20 bg-coral/10 px-4 py-3">
+      <AlertTriangle className="h-4.5 w-4.5 shrink-0 text-coral" strokeWidth={1.75} />
+      <p className="min-w-0 flex-1 text-[14px] text-ink">
         You've used {used} of {limit} repurposes this month. {remaining} remaining.
       </p>
       <button
@@ -58,7 +58,7 @@ export function UsageNudgeBanner({
         type="button"
         onClick={dismiss}
         aria-label="Dismiss"
-        className="shrink-0 rounded-md p-1 text-[#92400E]/60 transition-colors hover:bg-[#FDE68A]/40 hover:text-[#92400E]"
+        className="shrink-0 rounded-full p-1 text-gray-muted transition-colors hover:bg-coral/15 hover:text-ink"
       >
         <X className="h-4 w-4" />
       </button>

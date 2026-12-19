@@ -1,4 +1,4 @@
-import { Check, X } from "lucide-react";
+import { Check, LockKeyhole, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
 import { cn } from "@/lib/utils";
@@ -83,7 +83,7 @@ export function UpgradeModal({
         aria-label="Close upgrade dialog"
         onClick={handleClose}
         className={cn(
-          "fixed inset-0 bg-[rgba(13,10,26,0.85)] backdrop-blur-sm",
+          "fixed inset-0 bg-ink/45 backdrop-blur-sm",
           isClosing ? "backdrop-exiting" : "backdrop-entering",
         )}
       />
@@ -93,7 +93,7 @@ export function UpgradeModal({
         aria-modal="true"
         aria-label="Upgrade your plan"
         className={cn(
-          "relative w-full max-w-[600px] rounded-[20px] bg-paper p-6 shadow-[0_24px_80px_rgba(0,0,0,0.3)] sm:p-10",
+          "relative w-full max-w-[600px] rounded-2xl border border-ink/[0.06] bg-paper p-6 sm:p-10",
           isClosing ? "modal-exiting" : "modal-entering",
         )}
       >
@@ -108,7 +108,7 @@ export function UpgradeModal({
 
         {/* Header */}
         <div className="text-center">
-          <div className="text-[48px] leading-none">🎉</div>
+          <div className="mx-auto grid size-12 place-items-center rounded-full bg-lime text-brand"><Check size={24} strokeWidth={1.75} /></div>
           <h2 className="mt-3 text-[22px] font-bold leading-tight tracking-[-0.5px] text-ink sm:text-[26px]">
             {atLimit ? "You've used all your free repurposes!" : "Unlock more repurposes"}
           </h2>
@@ -117,7 +117,7 @@ export function UpgradeModal({
           </p>
 
           {typeof used === "number" && typeof limit === "number" ? (
-            <div className="mt-4 inline-flex items-center rounded-full border border-[#FCA5A5] bg-[#FFF3F3] px-3.5 py-1.5 text-[14px] font-semibold text-[#B91C1C]">
+            <div className="mt-4 inline-flex items-center rounded-full border border-coral/20 bg-coral/10 px-3.5 py-1.5 font-mono text-[13px] font-medium text-ink">
               {used}/{limit} repurposes used this month
             </div>
           ) : null}
@@ -131,8 +131,8 @@ export function UpgradeModal({
               className={cn(
                 "relative rounded-2xl p-6",
                 plan.highlight
-                  ? "border-2 border-brand bg-[linear-gradient(180deg,#F5F0FF,#FFFFFF)] shadow-[0_0_30px_rgba(108,58,232,0.15)]"
-                  : "border border-[#E5E7EB]",
+                  ? "border border-brand bg-soft-stone"
+                  : "border border-ink/[0.06] bg-paper",
               )}
             >
               {plan.highlight ? (
@@ -142,15 +142,15 @@ export function UpgradeModal({
               ) : null}
 
               <p
-                className={cn("text-[18px] font-bold", plan.highlight ? "text-brand" : "text-ink")}
+                  className="text-[18px] font-semibold text-ink"
               >
                 {plan.name}
               </p>
               <p className="mt-1 flex items-baseline gap-1">
                 <span
                   className={cn(
-                    "text-[40px] font-bold leading-none tracking-[-1px]",
-                    plan.highlight ? "text-brand" : "text-ink",
+                    "font-mono text-[40px] font-semibold leading-none",
+                    "text-ink",
                   )}
                 >
                   {plan.price}
@@ -167,18 +167,15 @@ export function UpgradeModal({
               <p className="mt-1 text-[13px] text-gray-muted">{plan.annual}</p>
 
               <div
-                className={cn("my-4 h-px w-full", plan.highlight ? "bg-brand/20" : "bg-[#E5E7EB]")}
+                className="my-4 h-px w-full bg-ink/[0.06]"
               />
 
               <ul className="space-y-2.5">
                 {plan.features.map((feature) => (
                   <li key={feature} className="flex gap-2 text-[14px] text-ink">
                     <Check
-                      className={cn(
-                        "mt-0.5 h-4 w-4 shrink-0",
-                        plan.highlight ? "text-brand" : "text-[oklch(0.65_0.16_155)]",
-                      )}
-                      strokeWidth={3}
+                      className="mt-0.5 h-4 w-4 shrink-0 text-brand"
+                      strokeWidth={1.75}
                     />
                     <span className="min-w-0">{feature}</span>
                   </li>
@@ -189,10 +186,10 @@ export function UpgradeModal({
                 type="button"
                 onClick={() => onUpgrade?.(plan.key)}
                 className={cn(
-                  "mt-6 flex h-12 w-full items-center justify-center rounded-xl text-[15px] font-semibold transition-all",
+                  "mt-6 flex h-12 w-full items-center justify-center rounded-full text-[15px] font-semibold transition-transform duration-150 active:scale-[0.98]",
                   plan.highlight
-                    ? "bg-gradient-to-r from-brand to-lime text-paper shadow-lg shadow-brand/25 hover:brightness-110"
-                    : "border border-brand text-brand hover:bg-brand hover:text-paper",
+                    ? "bg-brand text-paper hover:bg-brand-deep"
+                    : "border border-brand text-brand hover:bg-soft-stone",
                 )}
               >
                 {plan.cta}
@@ -203,7 +200,7 @@ export function UpgradeModal({
 
         {/* Trust badges */}
         <p className="mt-6 text-center text-[12.5px] text-gray-muted">
-          🔒 Secure payments · ↩️ Cancel anytime · ✅ Instant activation
+          <span className="inline-flex items-center justify-center gap-1.5"><LockKeyhole size={14} strokeWidth={1.75} />Secure payments · Cancel anytime · Instant activation</span>
         </p>
 
         <div className="mt-4 text-center">

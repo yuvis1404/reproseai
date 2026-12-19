@@ -27,44 +27,38 @@ export function UsageCard({ userId, onUpgrade }: Props) {
   const state = pct >= 100 ? "full" : pct >= 80 ? "high" : pct >= 50 ? "mid" : "ok";
 
   const fill =
-    state === "full"
-      ? "linear-gradient(90deg, #dc2626, #ef4444)"
-      : state === "high"
-        ? "linear-gradient(90deg, #ea580c, #fb923c)"
-        : state === "mid"
-          ? "linear-gradient(90deg, #d97706, #fbbf24)"
-          : "linear-gradient(90deg, #16a34a, #4ade80)";
+    state === "full" || state === "high" ? "var(--color-coral)" : "var(--color-brand)";
 
   return (
-    <div className="m-2 rounded-xl border border-white/[0.08] bg-white/[0.04] p-4">
+    <div className="m-2 rounded-2xl border border-paper/10 bg-paper/[0.06] p-4">
       <div className="flex items-center justify-between gap-2">
-        <span className="rounded bg-brand/20 px-1.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-brand-glow">
+        <span className="rounded-full bg-lime px-2 py-1 text-[11px] font-semibold uppercase tracking-wide text-ink">
           {tier}
         </span>
-        <span className="text-[13px] font-bold text-paper">
+        <span className="font-mono text-[12px] font-medium text-paper">
           {used}/{limit} used
         </span>
       </div>
-      <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-white/10">
+      <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-paper/15">
         <div
           className="h-full rounded-full transition-[width] duration-300"
           style={{ width: `${pct}%`, background: fill }}
         />
       </div>
-      <p className="mt-2 text-[11px] font-medium text-white/40">Repurposes this month</p>
+      <p className="mt-2 text-[11px] font-medium text-paper/60">Repurposes this month</p>
       {state === "mid" ? (
-        <span className="mt-2 inline-block rounded bg-[#fbbf24]/20 px-1.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#fbbf24]">
+        <span className="mt-2 inline-block rounded-full bg-lime px-2 py-1 text-[11px] font-semibold uppercase tracking-wide text-ink">
           Running low
         </span>
       ) : null}
       {state === "high" ? (
-        <p className="mt-2 text-[11px] font-semibold text-[#fb923c]">Almost at limit</p>
+        <p className="mt-2 text-[11px] font-semibold text-coral">Almost at limit</p>
       ) : null}
       {state === "full" ? (
         <button
           type="button"
           onClick={onUpgrade}
-          className="mt-2 w-full rounded-lg border border-[#ef4444]/40 bg-[#ef4444]/15 px-2 py-1.5 text-[11px] font-bold uppercase tracking-wide text-[#fca5a5]"
+          className="mt-2 w-full rounded-full border border-coral/50 bg-coral/15 px-2 py-1.5 text-[11px] font-semibold uppercase tracking-wide text-paper"
         >
           Upgrade to continue
         </button>
