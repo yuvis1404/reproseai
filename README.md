@@ -4,7 +4,7 @@ hi
 
 This project was built with [Lovable](https://lovable.dev).
 
-**Live app**: https://reproseai.lovable.app
+**Live app**: https://reproseai.tech
 
 ## Build with Lovable
 
